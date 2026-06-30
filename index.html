@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, 
+  initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <title>О компании</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <link rel="icon" type="image/x-icon" href="./img/favicon/blagoda-favicon.png">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav id="nav" class="header-nav">
+          <div class="header-content row">
+            <a href="#!">
+              <img
+                src="./img/logo/blagoda-logo.png"
+                alt="blagoda logo"
+                class="header-logo"
+              />
+            </a>
+            <ul class="nav-list">
+              <li id="nav-item"><a href="#!">О компании</a></li>
+              <li id="nav-item"><a href="#!">Продукция</a></li>
+              <li id="nav-item"><a href="#!">Фирменные магазины</a></li>
+              <li id="nav-item"><a href="./wholesalers.html">Оптовикам</a></li>
+              <li id="nav-item"><a href="#!">Новости</a></li>
+              <li id="nav-item"><a href="#!">Контакты</a></li>
+            </ul>
+            <button id="nav-btn" class="nav-button">
+              <img
+                id="nav-btn-img"
+                src="./img/icons/nav-btn.svg"
+                alt="nav-button"
+              />
+            </button>
+          </div>
+        </nav>
+
+        <h1 class="header-title">О компании</h1>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <ul>
+            <li><a href="#!">Главная</a></li>
+            <li><a href="#!">О компании</a></li>
+          </ul>
+        </div>
+
+        <article class="article-text">
+          <p>
+            Мясомолочный комбинат «Благода» — надёжный производитель натуральной
+            молочной и мясной продукции с многолетними традициями. Расположенный
+            в сердце Черноземья, комбинат объединяет современное сельское
+            хозяйство и передовые технологии переработки, чтобы каждый день
+            обеспечивать потребителей качественными, безопасными и вкусными
+            продуктами.
+          </p>
+          <p>
+            Собственное поголовье крупного рогатого скота, выращивание кормов на
+            контролируемых полях и строгий ветеринарный контроль — основа
+            стабильного качества сырья. На базе комбината функционируют молочный
+            и мясной цеха, оснащённые современным оборудованием, что позволяет
+            выпускать широкий ассортимент продукции: от пастеризованного молока,
+            кефира и творога до охлаждённой говядины, колбасных изделий и
+            полуфабрикатов.
+          </p>
+          <div class="img-section row">
+            <img
+              src="./img/page-content/buy-pmr.png"
+              alt="Покупай приднестровское"
+            />
+            <p id="img-section-text">
+              Продукция ТМ «Благода» представлена в торговых сетях и независимых
+              магазинах более чем 10 регионов Центральной России. Ежегодно
+              предприятие перерабатывает свыше 30 000 тонн молока и производит
+              более 5 000 тонн мясной продукции, придерживаясь принципов полного
+              цикла — «от поля до прилавка».
+            </p>
+          </div>
+
+          <p>
+            Особое внимание уделяется экологичности и натуральности: в
+            производстве не используются искусственные консерванты,
+            стабилизаторы и ГМО. Благодаря этому продукция «Благоды» завоевала
+            доверие тысяч семей, а также получила признание на региональных
+            выставках и дегустациях.
+          </p>
+          <p>
+            Мы верим, что настоящее качество рождается в заботе — о животных, о
+            земле и о людях. И каждый день работаем, чтобы оправдывать ваше
+            доверие.
+          </p>
+        </article>
+
+        <section class="slider-section">
+          <div class="slider-row">
+            <button onclick="go(-1)">‹</button>
+            <div id="viewport">
+              <div id="track">
+                <div class="slide">
+                  <img src="./img/slider/clear.jpg" alt="Фото1" />
+                </div>
+                <div class="slide">
+                  <img src="./img/slider/clear.jpg" alt="Фото2" />
+                </div>
+                <div class="slide">
+                  <img src="./img/slider/clear.jpg" alt="Фото3" />
+                </div>
+                <div class="slide">
+                  <img src="./img/slider/clear.jpg" alt="Фото4" />
+                </div>
+                <div class="slide">
+                  <img src="./img/slider/clear.jpg" alt="Фото5" />
+                </div>
+              </div>
+            </div>
+            <button onclick="go(1)">›</button>
+          </div>
+        </section>
+
+        <section class="photo-section">
+          <a href="#!"
+            ><img
+              src="./img/page-content/history.jpg"
+              alt="history"
+              class="photo-item"
+          /></a>
+          <a href="#!"
+            ><img
+              src="./img/page-content/partners.jpg"
+              alt="partners"
+              class="photo-item"
+          /></a>
+          <a href="#!"
+            ><img
+              src="./img/page-content/vacancies.jpg"
+              alt="vacancies"
+              class="photo-item"
+          /></a>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <a href="#!">
+            <img
+              src="./img/logo/high-q-logo.png"
+              alt="blagoda-logo"
+              class="footer-logo"
+            />
+          </a>
+          <div class="footer-ul">
+            <ul>
+              <a href="#!"><li>О компании</li></a>
+              <a href="#!"><li>Продукция</li></a>
+              <a href="#!"><li>Фирменные магазины</li></a>
+            </ul>
+          </div>
+
+          <address class="footer-contacts">
+            <ul class="footer-contacts-ul">
+              <li class="footer-contacts-li">
+                Приемная: <a href="tel:+37355731531">+373 /557/ 3 15 31</a>
+              </li>
+              <li class="footer-contacts-li">
+                Почта: <a href="mailto:blagoda@gmail.com">blagoda@gmail.com</a>
+              </li>
+            </ul>
+          </address>
+
+          <div class="footer-right">
+            <div class="footer-nav">
+              <ul class="row">
+                <li class="footer-social">
+                  <a href="#!"
+                    ><img
+                      src="./img/icons/insta.svg"
+                      alt="insta"
+                      class="footer-socials-img"
+                  /></a>
+                </li>
+                <li class="footer-social">
+                  <a href="#!"
+                    ><img
+                      src="./img/icons/facebook.svg"
+                      alt="facebook"
+                      class="footer-socials-img"
+                  /></a>
+                </li>
+                <li class="footer-social">
+                  <a href="#!"
+                    ><img
+                      src="./img/icons/tiktok.svg"
+                      alt="tiktok"
+                      class="footer-socials-img"
+                  /></a>
+                </li>
+                <li class="footer-social">
+                  <a href="#!"
+                    ><img
+                      src="./img/icons/youtube.svg"
+                      alt="youtube"
+                      class="footer-socials-img"
+                  /></a>
+                </li>
+                <li class="footer-social">
+                  <a href="#!"
+                    ><img
+                      src="./img/icons/mail.svg"
+                      alt="mail"
+                      class="footer-socials-img"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <small>© ООО Динисалл, 2026</small>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
